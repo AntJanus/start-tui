@@ -1,0 +1,941 @@
+{
+  "tools": [
+    {
+      "name": "vim",
+      "description": "Vi IMproved - enhanced text editor",
+      "category": "Editors",
+      "url": "https://www.vim.org",
+      "packages": {"dnf": "vim-enhanced", "winget": "vim.vim", "scoop": "vim", "choco": "vim"}
+    },
+    {
+      "name": "nvim",
+      "description": "Neovim - hyperextensible Vim-based text editor",
+      "category": "Editors",
+      "url": "https://neovim.io",
+      "package": "neovim",
+      "packages": {"winget": "Neovim.Neovim", "scoop": "neovim", "choco": "neovim"}
+    },
+    {
+      "name": "nano",
+      "description": "Simple, easy-to-use text editor",
+      "category": "Editors",
+      "url": "https://www.nano-editor.org",
+      "packages": {"winget": "GNU.Nano", "scoop": "nano", "choco": "nano"}
+    },
+    {
+      "name": "emacs",
+      "description": "Extensible, customizable, self-documenting text editor",
+      "category": "Editors",
+      "url": "https://www.gnu.org/software/emacs/",
+      "packages": {"apk": "emacs-nox", "winget": "GNU.Emacs", "choco": "emacs"}
+    },
+    {
+      "name": "helix",
+      "description": "Post-modern modal text editor",
+      "category": "Editors",
+      "url": "https://helix-editor.com",
+      "packages": {"apt": null, "winget": "Helix.Helix", "scoop": "helix", "choco": "helix"},
+      "binary": "hx",
+      "binaries": {"pacman": "helix", "zypper": "helix", "scoop": "helix"}
+    },
+    {
+      "name": "micro",
+      "description": "Modern and intuitive terminal-based text editor",
+      "category": "Editors",
+      "url": "https://micro-editor.github.io",
+      "packages": {"zypper": "micro-editor", "winget": "zyedidia.micro", "scoop": "micro", "choco": "micro"}
+    },
+    {
+      "name": "kakoune",
+      "description": "Modal editor with multiple selections",
+      "category": "Editors",
+      "url": "https://kakoune.org",
+      "binary": "kak"
+    },
+    {
+      "name": "vi",
+      "description": "Classic visual text editor",
+      "category": "Editors",
+      "url": "https://ex-vi.sourceforge.net",
+      "packages": {"brew": null, "port": null, "apt": "vim", "dnf": "vim-minimal", "pacman": "ex-vi-compat", "zypper": "vim", "apk": null, "scoop": "vim"}
+    },
+    {
+      "name": "joe",
+      "description": "Joe's Own Editor - WordStar-like text editor",
+      "category": "Editors",
+      "url": "https://joe-editor.sourceforge.io",
+      "packages": {"winget": "joe.joe"}
+    },
+    {
+      "name": "ed",
+      "description": "Line-oriented text editor",
+      "category": "Editors",
+      "url": "https://www.gnu.org/software/ed/",
+      "packages": {"brew": null, "port": null}
+    },
+    {
+      "name": "htop",
+      "description": "Interactive process viewer",
+      "category": "System",
+      "url": "https://htop.dev"
+    },
+    {
+      "name": "btop",
+      "description": "Resource monitor with modern interface",
+      "category": "System",
+      "url": "https://github.com/aristocratos/btop",
+      "packages": {"winget": "aristocratos.btop4win", "scoop": "btop"},
+      "binaries": {"winget": "btop4win"}
+    },
+    {
+      "name": "top",
+      "description": "Display and update sorted process information",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/top.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "procps", "apk": "procps-ng"}
+    },
+    {
+      "name": "ps",
+      "description": "Report process status",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/ps.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "procps", "apk": "procps-ng"}
+    },
+    {
+      "name": "kill",
+      "description": "Send signals to processes",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/kill.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "util-linux-core", "pacman": "util-linux", "zypper": "util-linux", "apk": null, "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "df",
+      "description": "Report file system disk space usage",
+      "category": "System",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "du",
+      "description": "Estimate file space usage",
+      "category": "System",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/du-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "free",
+      "description": "Display amount of free and used memory",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/free.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "procps", "apk": "procps-ng"}
+    },
+    {
+      "name": "lsof",
+      "description": "List open files",
+      "category": "System",
+      "url": "https://github.com/lsof-org/lsof",
+      "packages": {"brew": null, "port": null}
+    },
+    {
+      "name": "strace",
+      "description": "Trace system calls and signals",
+      "category": "System",
+      "url": "https://strace.io",
+      "packages": {"brew": null, "port": null}
+    },
+    {
+      "name": "dmesg",
+      "description": "Print kernel ring buffer messages",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/dmesg.1.html",
+      "packages": {"brew": null, "port": null, "apt": "util-linux", "dnf": "util-linux-core", "pacman": "util-linux", "zypper": "util-linux"}
+    },
+    {
+      "name": "uptime",
+      "description": "Show how long system has been running",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/uptime.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "coreutils-systemd", "apk": "procps-ng", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "uname",
+      "description": "Print system information",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/uname.1.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "hostname",
+      "description": "Show or set the system's host name",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/hostname.1.html",
+      "packages": {"brew": null, "port": null, "pacman": "inetutils", "apk": "net-tools", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "whoami",
+      "description": "Print effective user name",
+      "category": "System",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/whoami-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "id",
+      "description": "Print user identity",
+      "category": "System",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/id-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "coreutils"}
+    },
+    {
+      "name": "w",
+      "description": "Show who is logged on and what they are doing",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/w.1.html",
+      "packages": {"brew": null, "port": null, "apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "procps", "apk": "procps-ng"}
+    },
+    {
+      "name": "last",
+      "description": "Show listing of last logged in users",
+      "category": "System",
+      "url": "https://www.man7.org/linux/man-pages/man1/last.1.html",
+      "packages": {"brew": null, "port": null, "apt": "wtmpdb", "dnf": "util-linux", "pacman": "util-linux", "zypper": "wtmpdb", "apk": "util-linux-login"}
+    },
+    {
+      "name": "dstat",
+      "description": "Versatile resource statistics tool",
+      "category": "System",
+      "url": "https://github.com/dagwieers/dstat",
+      "packages": {"brew": null, "port": null, "apt": "pcp", "dnf": "pcp-dstat", "pacman": null, "zypper": null, "apk": null}
+    },
+    {
+      "name": "glances",
+      "description": "Cross-platform system monitoring tool",
+      "category": "System",
+      "url": "https://nicolargo.github.io/glances/",
+      "packages": {"zypper": null}
+    },
+    {
+      "name": "procs",
+      "description": "Modern replacement for ps written in Rust",
+      "category": "System",
+      "url": "https://github.com/dalance/procs",
+      "packages": {"dnf": null, "winget": "dalance.procs", "scoop": "procs", "choco": "procs"}
+    },
+    {
+      "name": "ncdu",
+      "description": "NCurses disk usage analyzer",
+      "category": "System",
+      "url": "https://dev.yorhel.nl/ncdu"
+    },
+    {
+      "name": "nmon",
+      "description": "Performance monitoring tool",
+      "category": "System",
+      "url": "https://nmon.sourceforge.net",
+      "packages": {"brew": null, "port": null}
+    },
+    {
+      "name": "curl",
+      "description": "Transfer data from or to a server",
+      "category": "Network",
+      "url": "https://curl.se",
+      "packages": {"brew": null, "winget": "cURL.cURL", "scoop": "curl", "choco": "curl"}
+    },
+    {
+      "name": "wget",
+      "description": "Network downloader",
+      "category": "Network",
+      "url": "https://www.gnu.org/software/wget/",
+      "packages": {"dnf": "wget2-wget", "winget": "JernejSimoncic.Wget", "scoop": "wget", "choco": "wget"}
+    },
+    {
+      "name": "ssh",
+      "description": "Secure shell client for remote login",
+      "category": "Network",
+      "url": "https://www.openssh.com",
+      "packages": {"brew": "openssh", "port": "openssh", "apt": "openssh-client", "dnf": "openssh-clients", "pacman": "openssh", "zypper": "openssh-clients", "apk": "openssh-client-default", "winget": "Microsoft.OpenSSH.Preview", "scoop": "openssh", "choco": "openssh"}
+    },
+    {
+      "name": "scp",
+      "description": "Secure copy - remote file copy over SSH",
+      "category": "Network",
+      "url": "https://www.openssh.com",
+      "packages": {"brew": "openssh", "port": "openssh", "apt": "openssh-client", "dnf": "openssh-clients", "pacman": "openssh", "zypper": "openssh-clients", "apk": "openssh-client-default", "winget": "Microsoft.OpenSSH.Preview", "scoop": "openssh", "choco": "openssh"}
+    },
+    {
+      "name": "rsync",
+      "description": "Fast, versatile file copying tool",
+      "category": "Network",
+      "url": "https://rsync.samba.org",
+      "packages": {"scoop": "cwrsync", "choco": "rsync"}
+    },
+    {
+      "name": "ping",
+      "description": "Send ICMP ECHO_REQUEST to network hosts",
+      "category": "Network",
+      "url": "https://www.man7.org/linux/man-pages/man8/ping.8.html",
+      "packages": {"brew": null, "port": null, "apt": "iputils-ping", "dnf": "iputils", "pacman": "iputils", "zypper": "iputils", "apk": "iputils-ping"}
+    },
+    {
+      "name": "traceroute",
+      "description": "Print the route packets take to network host",
+      "category": "Network",
+      "url": "https://traceroute.sourceforge.net",
+      "packages": {"brew": null}
+    },
+    {
+      "name": "dig",
+      "description": "DNS lookup utility",
+      "category": "Network",
+      "url": "https://www.isc.org/bind/",
+      "packages": {"brew": "bind", "port": "bind9", "apt": "bind9-dnsutils", "dnf": "bind-utils", "pacman": "bind", "zypper": "bind-utils", "apk": "bind-tools", "scoop": "bind", "choco": "bind-toolsonly"}
+    },
+    {
+      "name": "nslookup",
+      "description": "Query Internet name servers",
+      "category": "Network",
+      "url": "https://www.isc.org/bind/",
+      "packages": {"brew": "bind", "port": "bind9", "apt": "bind9-dnsutils", "dnf": "bind-utils", "pacman": "bind", "zypper": "bind-utils", "apk": "bind-tools"}
+    },
+    {
+      "name": "netstat",
+      "description": "Network statistics",
+      "category": "Network",
+      "url": "https://net-tools.sourceforge.io",
+      "packages": {"brew": null, "port": null, "apt": "net-tools", "dnf": "net-tools", "pacman": "net-tools", "zypper": "net-tools-deprecated", "apk": "net-tools"}
+    },
+    {
+      "name": "ss",
+      "description": "Socket statistics - investigate sockets",
+      "category": "Network",
+      "url": "https://www.man7.org/linux/man-pages/man8/ss.8.html",
+      "packages": {"brew": "iproute2mac", "port": null, "apt": "iproute2", "dnf": "iproute", "pacman": "iproute2", "zypper": "iproute2", "apk": "iproute2-ss"}
+    },
+    {
+      "name": "ip",
+      "description": "Show and manipulate routing, devices, and tunnels",
+      "category": "Network",
+      "url": "https://www.man7.org/linux/man-pages/man8/ip.8.html",
+      "packages": {"brew": "iproute2mac", "port": "iproute2mac", "apt": "iproute2", "dnf": "iproute", "pacman": "iproute2", "zypper": "iproute2", "apk": "iproute2"}
+    },
+    {
+      "name": "ifconfig",
+      "description": "Configure network interface parameters",
+      "category": "Network",
+      "url": "https://net-tools.sourceforge.io",
+      "packages": {"brew": null, "port": null, "apt": "net-tools", "dnf": "net-tools", "pacman": "net-tools", "zypper": "net-tools-deprecated", "apk": "net-tools"}
+    },
+    {
+      "name": "nmap",
+      "description": "Network exploration tool and security scanner",
+      "category": "Network",
+      "url": "https://nmap.org",
+      "packages": {"winget": "Insecure.Nmap", "scoop": "nmap", "choco": "nmap"}
+    },
+    {
+      "name": "tcpdump",
+      "description": "Dump traffic on a network",
+      "category": "Network",
+      "url": "https://www.tcpdump.org"
+    },
+    {
+      "name": "mtr",
+      "description": "Network diagnostic tool combining ping and traceroute",
+      "category": "Network",
+      "url": "https://www.bitwizard.nl/mtr/"
+    },
+    {
+      "name": "httpie",
+      "description": "User-friendly HTTP client",
+      "category": "Network",
+      "url": "https://httpie.io",
+      "packages": {"choco": "httpie"}
+    },
+    {
+      "name": "xh",
+      "description": "Friendly and fast HTTP client",
+      "category": "Network",
+      "url": "https://github.com/ducaale/xh",
+      "packages": {"dnf": null, "winget": "ducaale.xh", "scoop": "xh", "choco": "xh"}
+    },
+    {
+      "name": "dog",
+      "description": "Command-line DNS client",
+      "category": "Network",
+      "url": "https://github.com/ogham/dog",
+      "packages": {"brew": null, "apt": null, "dnf": null, "winget": "ogham.dog", "scoop": "dog"}
+    },
+    {
+      "name": "bandwhich",
+      "description": "Network utilization monitor by process",
+      "category": "Network",
+      "url": "https://github.com/imsnif/bandwhich",
+      "packages": {"apt": null, "dnf": null, "zypper": null, "scoop": "bandwhich", "choco": "bandwhich"}
+    },
+    {
+      "name": "git",
+      "description": "Distributed version control system",
+      "category": "DevTools",
+      "url": "https://git-scm.com",
+      "packages": {"winget": "Git.Git", "scoop": "git", "choco": "git"}
+    },
+    {
+      "name": "make",
+      "description": "Build automation tool",
+      "category": "DevTools",
+      "url": "https://www.gnu.org/software/make/",
+      "packages": {"brew": null, "port": null, "winget": "ezwinports.make", "scoop": "make", "choco": "make"}
+    },
+    {
+      "name": "cmake",
+      "description": "Cross-platform build system generator",
+      "category": "DevTools",
+      "url": "https://cmake.org",
+      "packages": {"winget": "Kitware.CMake", "scoop": "cmake", "choco": "cmake"}
+    },
+    {
+      "name": "gcc",
+      "description": "GNU Compiler Collection - C/C++ compiler",
+      "category": "DevTools",
+      "url": "https://gcc.gnu.org",
+      "packages": {"brew": null, "port": null, "winget": "BrechtSanders.WinLibs.POSIX.UCRT", "scoop": "gcc", "choco": "mingw"}
+    },
+    {
+      "name": "cargo",
+      "description": "Rust package manager and build tool",
+      "category": "DevTools",
+      "url": "https://doc.rust-lang.org/cargo/",
+      "packages": {"brew": "rust", "pacman": "rust", "winget": "Rustlang.Rustup", "scoop": "rust", "choco": "rust"}
+    },
+    {
+      "name": "rustc",
+      "description": "Rust compiler",
+      "category": "DevTools",
+      "url": "https://www.rust-lang.org",
+      "packages": {"brew": "rust", "port": "rust", "dnf": "rust", "pacman": "rust", "zypper": "rust", "apk": "rust", "winget": "Rustlang.Rustup", "scoop": "rust", "choco": "rust"}
+    },
+    {
+      "name": "node",
+      "description": "JavaScript runtime built on V8",
+      "category": "DevTools",
+      "url": "https://nodejs.org",
+      "packages": {"port": "nodejs24", "apt": "nodejs", "dnf": "nodejs", "pacman": "nodejs", "zypper": "nodejs-default", "apk": "nodejs", "winget": "OpenJS.NodeJS", "scoop": "nodejs", "choco": "nodejs"}
+    },
+    {
+      "name": "npm",
+      "description": "Node package manager",
+      "category": "DevTools",
+      "url": "https://www.npmjs.com",
+      "packages": {"brew": "node", "port": "npm11", "dnf": "nodejs-npm", "zypper": "npm-default", "winget": "OpenJS.NodeJS", "scoop": "nodejs", "choco": "nodejs"}
+    },
+    {
+      "name": "npx",
+      "description": "Execute npm package binaries",
+      "category": "DevTools",
+      "url": "https://docs.npmjs.com/cli/commands/npx",
+      "packages": {"brew": "node", "port": "npm11", "apt": "npm", "dnf": "nodejs-npm", "pacman": "npm", "zypper": "npm-default", "apk": "npm", "winget": "OpenJS.NodeJS", "scoop": "nodejs", "choco": "nodejs"}
+    },
+    {
+      "name": "python",
+      "description": "Interactive high-level programming language",
+      "category": "DevTools",
+      "url": "https://www.python.org",
+      "packages": {"brew": "python3", "port": null, "apt": "python-is-python3", "dnf": "python-unversioned-command", "zypper": null, "apk": "python3", "winget": "Python.PythonInstallManager", "scoop": "python", "choco": "python"},
+      "binaries": {"brew": "python3"}
+    },
+    {
+      "name": "python3",
+      "description": "Python 3 interpreter",
+      "category": "DevTools",
+      "url": "https://www.python.org",
+      "packages": {"port": null, "pacman": "python", "winget": "Python.PythonInstallManager", "scoop": "python", "choco": "python3"}
+    },
+    {
+      "name": "pip",
+      "description": "Python package installer",
+      "category": "DevTools",
+      "url": "https://pip.pypa.io",
+      "packages": {"brew": "python3", "port": null, "apt": "python3-pip", "dnf": "python3-pip", "pacman": "python-pip", "zypper": "python3-pip", "apk": "py3-pip", "scoop": "python", "choco": "python"},
+      "binaries": {"brew": "pip3"}
+    },
+    {
+      "name": "go",
+      "description": "Go programming language compiler and tools",
+      "category": "DevTools",
+      "url": "https://go.dev",
+      "packages": {"apt": "golang-go", "dnf": "golang", "winget": "GoLang.Go", "scoop": "go", "choco": "golang"}
+    },
+    {
+      "name": "java",
+      "description": "Java runtime environment",
+      "category": "DevTools",
+      "url": "https://www.java.com",
+      "packages": {"brew": "temurin", "port": "openjdk25", "apt": "default-jre", "dnf": "java-25-openjdk", "pacman": "jre-openjdk", "zypper": "java-21-openjdk", "apk": "openjdk21-jre", "winget": "EclipseAdoptium.Temurin.25.JDK", "choco": "temurin"}
+    },
+    {
+      "name": "javac",
+      "description": "Java compiler",
+      "category": "DevTools",
+      "url": "https://www.java.com",
+      "packages": {"brew": "temurin", "port": "openjdk25", "apt": "default-jdk", "dnf": "java-25-openjdk-devel", "pacman": "jdk-openjdk", "zypper": "java-21-openjdk-devel", "apk": null, "winget": "EclipseAdoptium.Temurin.25.JDK", "choco": "temurin"}
+    },
+    {
+      "name": "docker",
+      "description": "Container platform",
+      "category": "DevTools",
+      "url": "https://www.docker.com",
+      "packages": {"apt": "docker.io", "dnf": "moby-engine", "winget": "Docker.DockerDesktop", "scoop": "docker", "choco": "docker-desktop"}
+    },
+    {
+      "name": "kubectl",
+      "description": "Kubernetes command-line tool",
+      "category": "DevTools",
+      "url": "https://kubernetes.io/docs/reference/kubectl/",
+      "packages": {"brew": "kubernetes-cli", "port": null, "apt": null, "dnf": "kubernetes-client", "zypper": null, "winget": "Kubernetes.kubectl", "scoop": "kubectl", "choco": "kubernetes-cli"}
+    },
+    {
+      "name": "terraform",
+      "description": "Infrastructure as code software tool",
+      "category": "DevTools",
+      "url": "https://www.terraform.io",
+      "packages": {"brew": null, "port": null, "apt": null, "dnf": null, "zypper": null, "apk": null, "winget": "Hashicorp.Terraform", "scoop": "terraform", "choco": "terraform"}
+    },
+    {
+      "name": "ansible",
+      "description": "IT automation platform",
+      "category": "DevTools",
+      "url": "https://www.ansible.com",
+      "packages": {"port": null}
+    },
+    {
+      "name": "vagrant",
+      "description": "Development environment management tool",
+      "category": "DevTools",
+      "url": "https://www.vagrantup.com",
+      "packages": {"port": null, "apt": null, "pacman": null, "zypper": null, "apk": null, "winget": "Hashicorp.Vagrant", "scoop": "vagrant", "choco": "vagrant"}
+    },
+    {
+      "name": "tmux",
+      "description": "Terminal multiplexer",
+      "category": "DevTools",
+      "url": "https://github.com/tmux/tmux"
+    },
+    {
+      "name": "screen",
+      "description": "Terminal multiplexer with VT100/ANSI emulation",
+      "category": "DevTools",
+      "url": "https://www.gnu.org/software/screen/"
+    },
+    {
+      "name": "gdb",
+      "description": "GNU debugger",
+      "category": "DevTools",
+      "url": "https://www.sourceware.org/gdb/",
+      "packages": {"port": null, "winget": "BrechtSanders.WinLibs.POSIX.UCRT", "scoop": "gdb"}
+    },
+    {
+      "name": "lldb",
+      "description": "LLVM debugger",
+      "category": "DevTools",
+      "url": "https://lldb.llvm.org",
+      "packages": {"brew": null, "port": null, "winget": "LLVM.LLVM", "choco": "llvm"}
+    },
+    {
+      "name": "valgrind",
+      "description": "Memory debugging and profiling tool",
+      "category": "DevTools",
+      "url": "https://valgrind.org",
+      "packages": {"brew": null, "port": null}
+    },
+    {
+      "name": "stow",
+      "description": "Symlink farm manager for managing software packages",
+      "category": "DevTools",
+      "url": "https://www.gnu.org/software/stow/"
+    },
+    {
+      "name": "bash",
+      "description": "Bourne-Again SHell - GNU command interpreter",
+      "category": "Shells",
+      "url": "https://www.gnu.org/software/bash/"
+    },
+    {
+      "name": "zsh",
+      "description": "Z shell - extended Bourne shell",
+      "category": "Shells",
+      "url": "https://www.zsh.org"
+    },
+    {
+      "name": "fish",
+      "description": "Friendly interactive shell",
+      "category": "Shells",
+      "url": "https://fishshell.com"
+    },
+    {
+      "name": "sh",
+      "description": "POSIX-compliant command interpreter",
+      "category": "Shells",
+      "url": "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sh.html",
+      "packages": {"brew": null, "port": null, "apt": "dash", "dnf": "bash", "pacman": "bash", "zypper": "bash-sh", "apk": null}
+    },
+    {
+      "name": "dash",
+      "description": "Debian Almquist Shell - fast POSIX shell",
+      "category": "Shells",
+      "url": "http://gondor.apana.org.au/~herbert/dash/",
+      "packages": {"brew": "dash-shell"}
+    },
+    {
+      "name": "tcsh",
+      "description": "C shell with file name completion",
+      "category": "Shells",
+      "url": "https://www.tcsh.org"
+    },
+    {
+      "name": "ksh",
+      "description": "KornShell command interpreter",
+      "category": "Shells",
+      "url": "http://www.kornshell.org",
+      "packages": {"brew": "ksh93", "apk": "loksh"}
+    },
+    {
+      "name": "nushell",
+      "description": "Modern shell with structured data pipelines",
+      "category": "Shells",
+      "url": "https://www.nushell.sh",
+      "packages": {"apt": null, "winget": "Nushell.Nushell", "scoop": "nu", "choco": "nushell"},
+      "binary": "nu"
+    },
+    {
+      "name": "elvish",
+      "description": "Expressive programming language and shell",
+      "category": "Shells",
+      "url": "https://elv.sh",
+      "packages": {"zypper": null, "winget": "elves.elvish", "scoop": "elvish", "choco": "elvish"}
+    },
+    {
+      "name": "xonsh",
+      "description": "Python-powered shell",
+      "category": "Shells",
+      "url": "https://xon.sh",
+      "packages": {"apk": null, "winget": "xonsh.xonsh-winget"}
+    },
+    {
+      "name": "ranger",
+      "description": "Console file manager with VI key bindings",
+      "category": "FileManagers",
+      "url": "https://ranger.github.io"
+    },
+    {
+      "name": "lf",
+      "description": "Terminal file manager written in Go",
+      "category": "FileManagers",
+      "url": "https://github.com/gokcehan/lf",
+      "packages": {"dnf": null, "winget": "gokcehan.lf", "scoop": "lf", "choco": "lf"}
+    },
+    {
+      "name": "nnn",
+      "description": "Fast, feature-rich file manager",
+      "category": "FileManagers",
+      "url": "https://github.com/jarun/nnn"
+    },
+    {
+      "name": "mc",
+      "description": "Midnight Commander - visual file manager",
+      "category": "FileManagers",
+      "url": "https://midnight-commander.org",
+      "packages": {"brew": "midnight-commander", "winget": "GNU.MidnightCommander", "choco": "mc"}
+    },
+    {
+      "name": "vifm",
+      "description": "Vi-like file manager",
+      "category": "FileManagers",
+      "url": "https://vifm.info",
+      "packages": {"choco": "vifm"}
+    },
+    {
+      "name": "broot",
+      "description": "Modern way to navigate directories",
+      "category": "FileManagers",
+      "url": "https://dystroy.org/broot/",
+      "packages": {"dnf": null, "winget": "Dystroy.broot", "scoop": "broot"}
+    },
+    {
+      "name": "xplr",
+      "description": "Hackable, minimal file explorer",
+      "category": "FileManagers",
+      "url": "https://xplr.dev",
+      "packages": {"apt": null, "dnf": null}
+    },
+    {
+      "name": "yazi",
+      "description": "Blazing fast terminal file manager",
+      "category": "FileManagers",
+      "url": "https://yazi-rs.github.io",
+      "packages": {"apt": null, "dnf": null, "winget": "sxyazi.yazi", "scoop": "yazi", "choco": "yazi"}
+    },
+    {
+      "name": "ffmpeg",
+      "description": "Record, convert and stream audio and video",
+      "category": "Media",
+      "url": "https://ffmpeg.org",
+      "packages": {"dnf": "ffmpeg-free", "zypper": "ffmpeg-7", "winget": "Gyan.FFmpeg", "scoop": "ffmpeg", "choco": "ffmpeg"}
+    },
+    {
+      "name": "ffplay",
+      "description": "Simple media player using FFmpeg libraries",
+      "category": "Media",
+      "url": "https://ffmpeg.org/ffplay.html",
+      "packages": {"brew": "ffmpeg", "port": null, "apt": "ffmpeg", "dnf": "ffmpeg-free", "pacman": "ffmpeg", "zypper": "ffmpeg-7", "winget": "Gyan.FFmpeg", "scoop": "ffmpeg", "choco": "ffmpeg"}
+    },
+    {
+      "name": "mpv",
+      "description": "Free, open-source media player",
+      "category": "Media",
+      "url": "https://mpv.io",
+      "packages": {"winget": "shinchiro.mpv", "choco": "mpvio"}
+    },
+    {
+      "name": "sox",
+      "description": "Sound eXchange - audio manipulation tool",
+      "category": "Media",
+      "url": "https://sox.sourceforge.net",
+      "packages": {"winget": "ChrisBagwell.SoX", "scoop": "sox", "choco": "sox.portable"}
+    },
+    {
+      "name": "imagemagick",
+      "description": "Image manipulation suite",
+      "category": "Media",
+      "url": "https://imagemagick.org",
+      "packages": {"port": "ImageMagick", "dnf": "ImageMagick", "zypper": "ImageMagick", "winget": "ImageMagick.ImageMagick", "scoop": "imagemagick", "choco": "imagemagick"},
+      "binary": "magick",
+      "binaries": {"port": "convert"}
+    },
+    {
+      "name": "cmus",
+      "description": "Console music player",
+      "category": "Media",
+      "url": "https://cmus.github.io",
+      "packages": {"dnf": null}
+    },
+    {
+      "name": "moc",
+      "description": "Music On Console - audio player",
+      "category": "Media",
+      "url": "https://moc.daper.net",
+      "packages": {"dnf": null, "pacman": null, "apk": null},
+      "binary": "mocp"
+    },
+    {
+      "name": "man",
+      "description": "Display manual pages",
+      "category": "Other",
+      "url": "https://www.man7.org/linux/man-pages/man1/man.1.html",
+      "packages": {"brew": null, "port": null, "apt": "man-db", "dnf": "man-db", "pacman": "man-db", "apk": "man-db"}
+    },
+    {
+      "name": "less",
+      "description": "File pager - view text files",
+      "category": "Other",
+      "url": "https://www.greenwoodsoftware.com/less/",
+      "packages": {"winget": "jftuga.less", "scoop": "less", "choco": "less"}
+    },
+    {
+      "name": "more",
+      "description": "File perusal filter for paging through text",
+      "category": "Other",
+      "url": "https://www.man7.org/linux/man-pages/man1/more.1.html",
+      "packages": {"brew": null, "port": null, "apt": "util-linux", "dnf": "util-linux-core", "pacman": "util-linux", "zypper": "util-linux", "apk": "util-linux-misc", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "cat",
+      "description": "Concatenate and print files",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "bat",
+      "description": "Cat clone with syntax highlighting and git integration",
+      "category": "Other",
+      "url": "https://github.com/sharkdp/bat",
+      "packages": {"winget": "sharkdp.bat", "scoop": "bat", "choco": "bat"},
+      "binaries": {"apt": "batcat"}
+    },
+    {
+      "name": "grep",
+      "description": "Print lines matching a pattern",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/grep/",
+      "packages": {"brew": null, "port": null, "scoop": "grep", "choco": "grep"}
+    },
+    {
+      "name": "rg",
+      "description": "Ripgrep - fast recursive text search",
+      "category": "Other",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "package": "ripgrep",
+      "packages": {"winget": "BurntSushi.ripgrep.MSVC", "scoop": "ripgrep", "choco": "ripgrep"}
+    },
+    {
+      "name": "fd",
+      "description": "Simple, fast alternative to find",
+      "category": "Other",
+      "url": "https://github.com/sharkdp/fd",
+      "packages": {"apt": "fd-find", "dnf": "fd-find", "winget": "sharkdp.fd", "scoop": "fd", "choco": "fd"},
+      "binaries": {"apt": "fdfind"}
+    },
+    {
+      "name": "fzf",
+      "description": "Command-line fuzzy finder",
+      "category": "Other",
+      "url": "https://github.com/junegunn/fzf",
+      "packages": {"winget": "junegunn.fzf", "scoop": "fzf", "choco": "fzf"}
+    },
+    {
+      "name": "jq",
+      "description": "Command-line JSON processor",
+      "category": "Other",
+      "url": "https://jqlang.github.io/jq/",
+      "packages": {"winget": "jqlang.jq", "scoop": "jq", "choco": "jq"}
+    },
+    {
+      "name": "yq",
+      "description": "Command-line YAML processor",
+      "category": "Other",
+      "url": "https://github.com/mikefarah/yq",
+      "packages": {"apt": null, "pacman": "go-yq", "apk": "yq-go", "winget": "MikeFarah.yq", "scoop": "yq", "choco": "yq"}
+    },
+    {
+      "name": "sed",
+      "description": "Stream editor for filtering and transforming text",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/sed/",
+      "packages": {"brew": null, "port": null, "winget": "mbuilov.sed", "scoop": "sed", "choco": "sed"}
+    },
+    {
+      "name": "awk",
+      "description": "Pattern scanning and processing language",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/gawk/",
+      "packages": {"port": null, "apt": "gawk", "dnf": "gawk", "pacman": "gawk", "zypper": "gawk", "apk": "gawk", "scoop": "gawk", "choco": "gawk"}
+    },
+    {
+      "name": "sort",
+      "description": "Sort lines of text files",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/sort-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "uniq",
+      "description": "Report or omit repeated lines",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/uniq-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "wc",
+      "description": "Word, line, character, and byte count",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/wc-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "head",
+      "description": "Output the first part of files",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/head-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "tail",
+      "description": "Output the last part of files",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/tail-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "tee",
+      "description": "Read from stdin and write to stdout and files",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/coreutils/manual/html_node/tee-invocation.html",
+      "packages": {"brew": null, "port": null, "apt": "coreutils", "dnf": "coreutils", "pacman": "coreutils", "zypper": "coreutils", "apk": "coreutils", "scoop": "uutils-coreutils"}
+    },
+    {
+      "name": "xargs",
+      "description": "Build and execute command lines from standard input",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/findutils/",
+      "packages": {"brew": null, "port": null, "apt": "findutils", "dnf": "findutils", "pacman": "findutils", "zypper": "findutils", "apk": "findutils", "scoop": "findutils"}
+    },
+    {
+      "name": "parallel",
+      "description": "Build and execute shell commands in parallel",
+      "category": "Other",
+      "url": "https://www.gnu.org/software/parallel/",
+      "packages": {"zypper": "gnu_parallel"}
+    },
+    {
+      "name": "watch",
+      "description": "Execute a program periodically and show output",
+      "category": "Other",
+      "url": "https://gitlab.com/procps-ng/procps",
+      "packages": {"apt": "procps", "dnf": "procps-ng", "pacman": "procps-ng", "zypper": "procps", "apk": "procps-ng"}
+    },
+    {
+      "name": "entr",
+      "description": "Run commands when files change",
+      "category": "Other",
+      "url": "https://eradman.com/entrproject/"
+    },
+    {
+      "name": "tldr",
+      "description": "Simplified and community-driven man pages",
+      "category": "Other",
+      "url": "https://tldr.sh",
+      "packages": {"brew": "tlrc", "port": "tealdeer", "apt": "tealdeer", "zypper": "tlrc", "apk": null, "winget": "tldr-pages.tlrc", "scoop": "tealdeer", "choco": "tealdeer"}
+    },
+    {
+      "name": "neofetch",
+      "description": "System information display tool",
+      "category": "Other",
+      "url": "https://github.com/dylanaraps/neofetch",
+      "packages": {"brew": null, "apt": null, "dnf": null, "pacman": null, "zypper": null, "apk": null, "scoop": "neofetch"}
+    },
+    {
+      "name": "fastfetch",
+      "description": "Fast system information tool",
+      "category": "Other",
+      "url": "https://github.com/fastfetch-cli/fastfetch",
+      "packages": {"winget": "Fastfetch-cli.Fastfetch", "scoop": "fastfetch", "choco": "fastfetch"}
+    },
+    {
+      "name": "cowsay",
+      "description": "Generate ASCII pictures of a cow with a message",
+      "category": "Other",
+      "url": "https://github.com/tnalpgge/rank-amateur-cowsay",
+      "packages": {"apk": null, "scoop": "cowsay"}
+    },
+    {
+      "name": "fortune",
+      "description": "Print a random, hopefully interesting, adage",
+      "category": "Other",
+      "url": "https://github.com/shlomif/fortune-mod",
+      "packages": {"apt": "fortune-mod", "dnf": "fortune-mod", "pacman": "fortune-mod"}
+    },
+    {
+      "name": "figlet",
+      "description": "Make large letters out of ordinary text",
+      "category": "Other",
+      "url": "http://www.figlet.org",
+      "packages": {"scoop": "figlet"}
+    },
+    {
+      "name": "lolcat",
+      "description": "Rainbow-colored cat command",
+      "category": "Other",
+      "url": "https://github.com/busyloop/lolcat",
+      "packages": {"zypper": null, "apk": null}
+    }
+  ]
+}

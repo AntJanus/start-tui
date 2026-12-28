@@ -1,0 +1,44 @@
+[package]
+name = "start-tui"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "A start menu for the terminal: browse and launch CLI apps from a three-column TUI"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/AntJanus/start-tui"
+keywords = ["tui", "terminal", "launcher", "cli"]
+categories = ["command-line-utilities"]
+
+[lib]
+name = "start_tui"
+path = "src/lib.rs"
+
+[[bin]]
+name = "start-tui"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.0"
+crossterm = "0.29.0"
+ctrlc = { version = "3.5.2", features = ["termination"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+dirs = "6.0.0"
+which = "8.0.0"
+tui-input = "0.15.0"
+atomic-write-file = "0.3.0"
+
+# Already built for crossterm; only the terminal watcher needs it directly, to ask whether the
+# terminal has hung up.
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", default-features = false, features = ["std", "event", "termios"] }
+
+[dev-dependencies]
+rustix = { version = "1.1", default-features = false, features = ["std", "event", "termios", "pty", "fs"] }
+
+# Coverage: use cargo-llvm-cov (install: cargo install cargo-llvm-cov)
+# Terminal summary:  cargo llvm-cov
+# HTML report:       cargo llvm-cov --open
+# LCOV (for CI):     cargo llvm-cov --lcov --output-path lcov.info
+# Exclude main.rs:   cargo llvm-cov --ignore-filename-regex 'src/main\.rs'

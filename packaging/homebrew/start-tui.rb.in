@@ -1,0 +1,36 @@
+#% TEMPLATE, not an installable formula. The version, download URL and
+#% checksums are placeholders written as @NAME@.
+#% scripts/render-formula.sh fills them from a release's SHA256SUMS and drops these #% lines.
+class StartTui < Formula
+  desc "Start menu for the terminal: browse and launch command-line apps"
+  homepage "https://github.com/AntJanus/start-tui"
+  # The Linux archive is the default and macOS overrides it below. Inside on_intel it would leave
+  # ARM Linux with no URL, and Homebrew would call the formula broken instead of naming x86_64.
+  url "@BASE_URL@/start-tui-v@VERSION@-x86_64-unknown-linux-gnu.tar.gz"
+  sha256 "@SHA256_X86_64_UNKNOWN_LINUX_GNU@"
+  license "MIT"
+
+  on_macos do
+    on_arm do
+      url "@BASE_URL@/start-tui-v@VERSION@-aarch64-apple-darwin.tar.gz"
+      sha256 "@SHA256_AARCH64_APPLE_DARWIN@"
+    end
+    on_intel do
+      url "@BASE_URL@/start-tui-v@VERSION@-x86_64-apple-darwin.tar.gz"
+      sha256 "@SHA256_X86_64_APPLE_DARWIN@"
+    end
+  end
+
+  on_linux do
+    depends_on arch: :x86_64
+  end
+
+  def install
+    bin.install "start-tui"
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/start-tui --version")
+    assert_match "Usage:", shell_output("#{bin}/start-tui help")
+  end
+end
